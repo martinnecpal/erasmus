@@ -35,7 +35,7 @@ contact:
 # status: done | prep | open      when: e.g. "12–18 May 2026"
 mobilities:
   - { dir: in,  type: Staff, who: Elvis Ahmetović,     length: 7 days, when: "24–29 November 2025", status: done }
-  - { dir: out, type: Staff, who: Martin Necpal,       length: "",     when: "November 2026",       status: done }
+  - { dir: out, type: Staff, who: Martin Necpal,       length: 6 days, when: "November 2026",       status: done }
   - { dir: in,  type: Staff, who: Jasmin Suljagić,     length: 5 days, when: "23–27 November 2026", status: done }
   - { dir: in,  type: Staff, who: Mersiha Suljkanović, length: 5 days, when: "23–27 November 2026", status: done }
 ---

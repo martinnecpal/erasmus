@@ -9,7 +9,7 @@ partner: University of Montenegro
 faculty: Faculty of Mechanical Engineering
 oid: E10208590
 call: "2024"
-project_no: ""            # e.g. 2024-1-SK01-KA171-HED-...
+project_no: 2024-1-SK01-KA171-HED-000238923
 field: Mechanical Engineering (ISCED 0710)
 start: Winter semester 2024/25
 

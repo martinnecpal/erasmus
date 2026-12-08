@@ -62,6 +62,6 @@ the **build** job shows whether Jekyll compiles; the deploy job is expected to f
 non-`main` branches (environment protection), which is fine and does not publish anything.
 
 ## Open items
-- Tuzla: length of Martin Necpal's mobility (November 2026) and project start are unknown.
+- Tuzla: length of Martin Necpal's mobility (November 2026) is unknown.
 - Tuzla mobility plan: keep only real mobilities (Martin's decision); no planned slots.
 - Podgorica: PhD students Lenghart and Beduš (June 2026, ICM2023 funds) stay in the list (13 total).

@@ -10,7 +10,7 @@ oid: ""
 call: "2025"
 project_no: 2025-1-SK01-KA171-HED-000344037
 field: Engineering, manufacturing and construction (ISCED 07)
-start: ""
+start: Winter semester 2025/26
 
 objectives:
   - Better shared use of staff, laboratories, equipment and software in teaching, research and innovation.
